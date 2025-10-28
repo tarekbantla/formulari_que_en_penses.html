@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Què en penses? - Formulari</title>
+    <link rel="stylesheet" href="que_en_penses.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Què en penses?</h1>
+        
+        <form action="que_en_penses_enviat.html" method="get">
+            <!-- Entrada de text curt -->
+            <div class="form-group">
+                <label for="nom" class="required">Nom i cognoms</label>
+                <input type="text" id="nom" name="nom" required>
+            </div>
+            
+            <!-- Entrada de correu electrònic -->
+            <div class="form-group">
+                <label for="email" class="required">Correu electrònic</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            
+            <!-- Entrada numèrica -->
+            <div class="form-group">
+                <label for="edat" class="required">Edat</label>
+                <input type="number" id="edat" name="edat" min="1" max="120" required>
+            </div>
+            
+            <!-- Entrada de text desplegable -->
+            <div class="form-group">
+                <label for="pais" class="required">País de residència</label>
+                <select id="pais" name="pais" required>
+                    <option value="" disabled selected>Selecciona el teu país</option>
+                    <option value="espanya">Espanya</option>
+                    <option value="frança">França</option>
+                    <option value="italia">Itàlia</option>
+                    <option value="alemanya">Alemanya</option>
+                    <option value="altres">Altres</option>
+                </select>
+            </div>
+            
+            <!-- Checkbox -->
+            <div class="form-group">
+                <label class="required">Quins temes et resulten més interessants? (mínim 1)</label>
+                <div class="checkbox-group">
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="tema1" name="temes" value="tecnologia" checked>
+                        <label for="tema1">Tecnologia</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="tema2" name="temes" value="ciencia">
+                        <label for="tema2">Ciència</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="tema3" name="temes" value="art">
+                        <label for="tema3">Art i cultura</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="tema4" name="temes" value="esports">
+                        <label for="tema4">Esports</label>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Radio buttons -->
+            <div class="form-group">
+                <label class="required">Valora la teva experiència general</label>
+                <div class="radio-group">
+                    <div class="radio-item">
+                        <input type="radio" id="valoracio1" name="valoracio" value="excelent" required>
+                        <label for="valoracio1">Excel·lent</label>
+                    </div>
+                    <div class="radio-item">
+                        <input type="radio" id="valoracio2" name="valoracio" value="bo" checked>
+                        <label for="valoracio2">Bo</label>
+                    </div>
+                    <div class="radio-item">
+                        <input type="radio" id="valoracio3" name="valoracio" value="regular">
+                        <label for="valoracio3">Regular</label>
+                    </div>
+                    <div class="radio-item">
+                        <input type="radio" id="valoracio4" name="valoracio" value="millorable">
+                        <label for="valoracio4">Millorable</label>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Entrada de text llarg -->
+            <div class="form-group">
+                <label for="comentari" class="required">Comentaris o suggerències</label>
+                <textarea id="comentari" name="comentari" placeholder="Comparteix els teus pensaments, idees o suggerències per millorar..." required></textarea>
+            </div>
+            
+            <!-- Botó d'enviament -->
+            <div class="btn-container">
+                <button type="submit" class="btn">Enviar formulari</button>
+            </div>
+            
+            <p class="form-note">Tots els camps marcats amb * són obligatoris.</p>
+        </form>
+    </div>
+</body>
+</html>
+
+html
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulari enviat</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Formulari enviat correctament</h1>
+        <p>Gràcies per compartir la teva opinió. Hem rebut el teu formulari correctament.</p>
+        <div class="btn-container">
+            <a href="que_en_penses.html" class="btn">Tornar al formulari</a>
+        </div>
+    </div>
+</body>
+</html>
